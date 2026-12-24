@@ -1,0 +1,15 @@
+{
+  "BSinfo.csv": "4b9627f42219cc5e4a41cdd07becdcdc65db3e3e6225ac4e48310bf4423e3e1d",
+  "CLstat.csv": "1deaa51dbe00bb55d16555a641813e93b9b5fe04db91cfa0d7f42ce199b3d2a2",
+  "ECstat.csv": "415b7986154077e3d31f87bbeb2004dbda74d1ca61c32745ab9a7786e7acfd19",
+  "versions": {
+    "sklearn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "xgboost": "3.4.1",
+    "catboost": "1.2.10",
+    "lightgbm": "4.6.0"
+  },
+  "protocol": "V1-fixed-10fold-chronological-75pct"
+}
