@@ -3,14 +3,14 @@
   "creators": [
     {
       "name": "Djenba, Fadhila",
-      "affiliation": "University of Oum El Bouaghi, Algeria"
+      "affiliation": "Research Laboratory on Computer Science's Complex Systems (ReLa(CS)²), University of Oum El Bouaghi, Oum El Bouaghi, Algeria"
     },
     {
-      "name": "Chebout, Mohamed Sedik",
-      "affiliation": "University of Oum El Bouaghi, Algeria"
+      "name": "Berakna, Nadia",
+      "affiliation": "LabGED Laboratory, Badji Mokhtar–Annaba University, Annaba, Algeria"
     }
   ],
-  "description": "Supplementary materials and reproducibility resources for the study of energy consumption estimation at unseen 5G base stations, including experimental notebooks, evaluation protocols, prediction outputs, statistical analyses, computational profiling and explainability results.",
+  "description": "Supplementary materials and reproducibility resources accompanying the ICISPA 2026 paper entitled 'Lightweight and Explainable Machine Learning for Predicting Energy Consumption in Unseen 5G Base Stations'. The package includes experimental notebooks, station-disjoint and joint spatial-temporal evaluation protocols, out-of-fold predictions, statistical analyses, station-level error assessments, computational profiling, SHAP explainability results, figure-generation scripts, and reproducibility instructions. Raw input data are not redistributed.",
   "version": "v1.0-camera-ready",
   "upload_type": "software",
   "access_right": "open",
@@ -22,6 +22,10 @@
     "Explainable AI",
     "SHAP",
     "Reproducibility",
-    "Base Stations"
+    "Base Stations",
+    "Station-Disjoint Evaluation",
+    "Spatial-Temporal Generalization",
+    "Gradient Boosting",
+    "Energy Efficiency"
   ]
 }
