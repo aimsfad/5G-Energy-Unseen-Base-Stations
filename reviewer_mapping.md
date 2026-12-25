@@ -1,4 +1,4 @@
-# Revision mapping
-- Reviewer 1: contemporaneous telemetry and zero-lead conditional estimation clarified in III-B; XGBoost/CatBoost/LightGBM included in III-C and IV-A; paired station errors and bootstrap in IV-B.
-- Reviewer 2: station-and-time holdout and its 816-station test population in III-C; exact 168-hour span and missing panel combinations in III-A; coverage by RU and station error association in IV-B; hour-level coverage in results/V1/coverage_hour.csv.
-- Remaining limitations: historical fit provenance not independently recoverable; aggregate SHAP only; no advance forecast; no causal missingness analysis; author information and repository URL pending.
+# Reviewer response mapping (V20)
+- R1: telemetry availability and zero-lead estimation: III-B; strong baselines: III-C, IV-A/B, Tables II/III; station-level heterogeneity: IV-C, Figs. 4/5.
+- R2: deployment scenario: III-B; chronological station-disjoint evaluation: III-C, IV-B, Tables III/IV; strong baselines: Tables II/III; 168-hour span, missing panel coverage and midnight sensitivity: III-A, Fig. 1; coverage associations and reweighting: IV-C, Table V.
+- Remaining limitations: observed records only, unknown missingness mechanism, no advance forecast, no independent end-to-end retraining, no ablation or nested tuning.
